@@ -1,0 +1,7 @@
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day 1 C# Basics\Demo1_HellowWorld\bin\Debug\Demo1_HellowWorld.exe.config
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day 1 C# Basics\Demo1_HellowWorld\bin\Debug\Demo1_HellowWorld.exe
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day 1 C# Basics\Demo1_HellowWorld\bin\Debug\Demo1_HellowWorld.pdb
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day 1 C# Basics\Demo1_HellowWorld\obj\Debug\Demo1_HellowWorld.csproj.AssemblyReference.cache
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day 1 C# Basics\Demo1_HellowWorld\obj\Debug\Demo1_HellowWorld.csproj.CoreCompileInputs.cache
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day 1 C# Basics\Demo1_HellowWorld\obj\Debug\Demo1_HellowWorld.exe
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day 1 C# Basics\Demo1_HellowWorld\obj\Debug\Demo1_HellowWorld.pdb
