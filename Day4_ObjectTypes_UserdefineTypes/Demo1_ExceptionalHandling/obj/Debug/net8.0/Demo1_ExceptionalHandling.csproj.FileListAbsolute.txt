@@ -1,0 +1,15 @@
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\bin\Debug\net8.0\Demo1_ExceptionalHandling.exe
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\bin\Debug\net8.0\Demo1_ExceptionalHandling.deps.json
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\bin\Debug\net8.0\Demo1_ExceptionalHandling.runtimeconfig.json
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\bin\Debug\net8.0\Demo1_ExceptionalHandling.dll
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\bin\Debug\net8.0\Demo1_ExceptionalHandling.pdb
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\Demo1_ExceptionalHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\Demo1_ExceptionalHandling.AssemblyInfoInputs.cache
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\Demo1_ExceptionalHandling.AssemblyInfo.cs
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\Demo1_ExceptionalHandling.csproj.CoreCompileInputs.cache
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\Demo1_ExceptionalHandling.sourcelink.json
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\Demo1_ExceptionalHandling.dll
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\refint\Demo1_ExceptionalHandling.dll
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\Demo1_ExceptionalHandling.pdb
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\Demo1_ExceptionalHandling.genruntimeconfig.cache
+C:\Users\Parth\source\repos\Wipro MS_Dynamics_8thJan26\Day4_ObjectTypes_UserdefineTypes\Demo1_ExceptionalHandling\obj\Debug\net8.0\ref\Demo1_ExceptionalHandling.dll
