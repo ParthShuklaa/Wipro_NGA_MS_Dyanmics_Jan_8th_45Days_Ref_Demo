@@ -49,7 +49,30 @@ namespace Demo_Collection_Stack_Queue
             // Step 7: Clear the stack of all items
             stack.Clear();
             Console.WriteLine("Stack cleared. Current Count after clearing: " + stack.Count);
-            
+
+            //with the help of lambda expression we can write it in oneline like
+            Func<int, bool> IsEven = number => number % 2 == 0;
+
+            //IN a collection if we want to implemnt lanbda expressinoa to find a number greater than 10 
+            List<int> numbers = new List<int> { 3, 5, 81, 45, 32, 15, 70 };
+            // displaying elements of the list 
+            foreach (int number in numbers)
+            {
+                Console.WriteLine(number);
+            }
+            int result = numbers.Find(n => n > 10); //lambda expression C#3.0
+            var evenNumber = numbers.Where(n => n % 2 == 0); //var is implicit type variable 
+            Console.WriteLine(  "here are the list of even number in the house..");
+            foreach (var item in evenNumber)
+            {
+                
+                Console.WriteLine(item);
+            }
+
+            Console.WriteLine( " here are the number greater than 10 in  list implemted via lambda expression"+result);
+
+
+
         }
     }
 }
